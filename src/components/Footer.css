@@ -1,0 +1,22 @@
+.footer {
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #a1a1aa;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 3rem;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.footer p {
+  letter-spacing: 0.3px;
+  color: #e5e7eb;
+}
+
+.footer:hover {
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 -6px 15px rgba(62, 161, 255, 0.2);
+}
